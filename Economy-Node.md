@@ -1,6 +1,5 @@
 # The Economy
-**A-RP's economy is a fluid economy that comprises a bank and market exchange system:<br>
-The Grand-Bank, and Grand-Exchange.**
+**A-RP's economy is a fluid economy that comprises a bank and market exchange system: The Grand-Bank, and Grand-Exchange.**
 
 <br>
 

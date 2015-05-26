@@ -4,7 +4,7 @@ The Grand-Bank, and Grand-Exchange.**
 
 <br>
 
-### Grand-Bank Accounts
+#### Grand-Bank Accounts
 
 >**Active Account:**
 - The player's Active account is accessible through use of Grand Bank Orbs, situated throughout the land.
@@ -17,9 +17,10 @@ The Grand-Bank, and Grand-Exchange.**
 - Interest rates apply to savings' accounts, typically earning 0.02%/hour. This rate is dependent upon the Grand-Bank's total reserves--the lower the reserves, the lower the interest rates.
 
 
-**Lottery System**
--	The Grand Bank will at times host lotteries, wherein tickets may be purchased at a incremental cost (0.01% Increased ticket cost / ticket sold)
--	A lottery ticket is represented by a physical entity, containing a unique serial number.
--	The lottery winner earns 50% from the sum of tickets sold.
-The 2 runners up earn 25% and 5% respectively.
--	The Grand Bank initiates the lottery with a 10% starting ticket pool. The Bank is left with 20% of the lottery earnings--thus a 10% gain.
+#### **Lottery System**
+>
+- The Grand Bank will at times host lotteries, wherein tickets may be purchased at a incremental cost (0.01% Increased ticket cost / ticket sold)
+- A lottery ticket is represented by a physical entity, containing a unique serial number.
+- The lottery winner earns 50% from the sum of tickets sold.
+- The 2 runners up earn 25% and 5% respectively.
+- The Grand Bank initiates the lottery with a 10% starting ticket pool. The Bank is left with 20% of the lottery earnings--thus a 10% gain.
